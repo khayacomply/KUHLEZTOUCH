@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://kuhleztouch.co.za/sitemap.xml
+
+# Block access to non-content folders to save crawl budget
+Disallow: /data/
+Disallow: /js/
+Disallow: /css/
+
+# Allow crawlers to see images
+Allow: /images/
+Allow: /images/sharon/
